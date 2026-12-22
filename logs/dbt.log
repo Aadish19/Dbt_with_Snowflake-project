@@ -1,0 +1,104 @@
+[0m23:36:21.760269 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F362E1D250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F360D35790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F36163A690>]}
+
+
+============================== 23:36:21.786174 | 851cdb3d-5003-41cb-9744-f3baff1b18ed ==============================
+[0m23:36:21.786174 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:36:21.787171 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\hp\\.dbt', 'invocation_command': 'dbt init', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m23:36:37.833613 [debug] [MainThread]: Starter project path: D:\Projects\Snowflake DBT Project\AWS_DBT_Snowflake\.venv\Lib\site-packages\dbt\include\starter_project
+[0m23:36:37.854828 [info ] [MainThread]: Setting up your profile.
+[0m23:36:46.737726 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m23:36:46.737726 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m23:36:46.737726 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m23:42:55.662554 [info ] [MainThread]: Profile aws_snowflake_dbt_project written to C:\Users\hp\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m23:42:55.682713 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m23:42:55.683712 [info ] [MainThread]: dbt version: 1.12.8
+[0m23:42:55.684709 [info ] [MainThread]: python version: 3.12.10
+[0m23:42:55.684709 [info ] [MainThread]: python path: D:\Projects\Snowflake DBT Project\AWS_DBT_Snowflake\.venv\Scripts\python.exe
+[0m23:42:55.684709 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:42:55.764955 [info ] [MainThread]: Using profiles dir at C:\Users\hp\.dbt
+[0m23:42:55.765956 [info ] [MainThread]: Using profiles.yml file at C:\Users\hp\.dbt\profiles.yml
+[0m23:42:55.765956 [info ] [MainThread]: Using dbt_project.yml file at D:\Projects\Snowflake DBT Project\AWS_DBT_Snowflake\aws_snowflake_dbt_project\dbt_project.yml
+[0m23:42:55.775957 [info ] [MainThread]: adapter type: snowflake
+[0m23:42:55.775957 [info ] [MainThread]: adapter version: 1.12.6
+[0m23:42:55.859010 [info ] [MainThread]: Configuration:
+[0m23:42:55.860012 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:42:55.860359 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:42:55.860993 [info ] [MainThread]: Required dependencies:
+[0m23:42:55.860993 [debug] [MainThread]: Executing "git --help"
+[0m23:42:55.900674 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:42:55.901673 [debug] [MainThread]: STDERR: "b''"
+[0m23:42:55.901673 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:42:55.901673 [info ] [MainThread]: Connection:
+[0m23:42:55.902673 [info ] [MainThread]:   account: YTDFZNB-JT66026
+[0m23:42:55.902673 [info ] [MainThread]:   user: LEARNINGINPROGRESS2K26
+[0m23:42:55.902673 [info ] [MainThread]:   database: AIRBNB
+[0m23:42:55.903670 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m23:42:55.903670 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m23:42:55.903670 [info ] [MainThread]:   schema: dbt_schema
+[0m23:42:55.903670 [info ] [MainThread]:   authenticator: None
+[0m23:42:55.904824 [info ] [MainThread]:   oauth_client_id: None
+[0m23:42:55.904824 [info ] [MainThread]:   query_tag: None
+[0m23:42:55.904824 [info ] [MainThread]:   client_session_keep_alive: False
+[0m23:42:55.904824 [info ] [MainThread]:   host: None
+[0m23:42:55.905884 [info ] [MainThread]:   port: None
+[0m23:42:55.905884 [info ] [MainThread]:   proxy_host: None
+[0m23:42:55.905884 [info ] [MainThread]:   proxy_port: None
+[0m23:42:55.905884 [info ] [MainThread]:   protocol: None
+[0m23:42:55.905884 [info ] [MainThread]:   connect_retries: 1
+[0m23:42:55.907065 [info ] [MainThread]:   connect_timeout: None
+[0m23:42:55.907065 [info ] [MainThread]:   retry_on_database_errors: False
+[0m23:42:55.908065 [info ] [MainThread]:   retry_all: False
+[0m23:42:55.908065 [info ] [MainThread]:   insecure_mode: False
+[0m23:42:55.908065 [info ] [MainThread]:   revocation_check_mode: None
+[0m23:42:55.908065 [info ] [MainThread]:   reuse_connections: True
+[0m23:42:55.909106 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m23:42:55.909106 [info ] [MainThread]:   workload_identity_provider: None
+[0m23:42:55.909106 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m23:42:55.910227 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m23:42:55.911238 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m23:42:56.122565 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m23:42:56.128874 [debug] [MainThread]: Using snowflake connection "debug"
+[0m23:42:56.128874 [debug] [MainThread]: On debug: select 1 as id
+[0m23:42:56.128874 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:42:57.593092 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.463 seconds
+[0m23:42:57.595091 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:42:57.595091 [info ] [MainThread]: [32mAll checks passed![0m
+[0m23:42:57.595091 [info ] [MainThread]: Your new dbt project "aws_snowflake_dbt_project" was created!
+Initialized new project in D:\Projects\Snowflake DBT Project\AWS_DBT_Snowflake\aws_snowflake_dbt_project\aws_snowflake_dbt_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:42:57.597574 [debug] [MainThread]: Command `dbt init` succeeded at 23:42:57.597574 after 395.96 seconds
+[0m23:42:57.598568 [debug] [MainThread]: Connection 'debug' was left open.
+[0m23:42:57.598568 [debug] [MainThread]: On debug: Close
+[0m23:42:57.787555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3634C6300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F360F14740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F360AD2AE0>]}
+[0m23:42:57.787555 [debug] [MainThread]: Flushing usage events
+[0m23:42:59.004113 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:27:59.766189 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002233F596E70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022344D8CDA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022342CE9700>]}
+
+
+============================== 22:27:59.815989 | 606fdaa8-95fc-41fb-b11b-937f38d8ece0 ==============================
+[0m22:27:59.815989 [info ] [MainThread]: Running with dbt=1.12.8
+[0m22:27:59.818998 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\hp\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt compile', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m22:27:59.819998 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Projects\Snowflake DBT Project\AWS_DBT_Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:27:59.822006 [debug] [MainThread]: Command `dbt compile` failed at 22:27:59.820998 after 0.33 seconds
+[0m22:27:59.822006 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022342A08B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002233F596E70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022342DA5520>]}
+[0m22:27:59.822006 [debug] [MainThread]: Flushing usage events
+[0m22:28:01.543304 [debug] [MainThread]: An error was encountered while trying to flush usage events
