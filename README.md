@@ -1,14 +1,14 @@
 ## Starting Requirements
-python version = 3.12.10
-git
+1. python version = 3.12.10
+2. git
 
 ## Terminal Commands
-pip install uv
-uv init
-uv sync (Rememeber to change the python-version to your preferred version)
-.venv/Scripts/Activate  (Activating virtual environment)
-uv add dbt-core  (All dependencies will be visible in pyproject.toml)
-uv add dbt-snowflake  (There's a catch - This will give error as uv says the project name and folder name is same so
+1. pip install uv
+2. uv init
+3. uv sync (Rememeber to change the python-version to your preferred version)
+4. .venv/Scripts/Activate  (Activating virtual environment)
+5. uv add dbt-core  (All dependencies will be visible in pyproject.toml)
+6. uv add dbt-snowflake  (There's a catch - This will give error as uv says the project name and folder name is same so
                         change the project folder name and then update same name in pyproject.toml file to run this command)
 
 ## After initial commit in main branch-> shifted to feature branch
@@ -64,9 +64,10 @@ Macros are just reusable functions that we can define one time under macros fold
 
 ## UPSERT
 UPsert is Update + Insert
-for this we just have to add unique key in config query at file level like
-{{config (materialized = 'incremental',
-          unique_key = 'date_day')}}
+
+- For this we just have to add unique key in config query at file level like
+   {{config (materialized = 'incremental',
+            unique_key = 'date_day')}}
 =============== Used in silver_bookings.sql
 
 ## Metadata driven pipeline
