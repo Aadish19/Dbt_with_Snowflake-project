@@ -83,3 +83,10 @@ Applying SCD to check for updated column data in new data pull and check for upd
 ## DBT clean
 Folders that are created in target folder with each command run can be referenced by dbt like cache and can cause unexpected behaviour
 so run "dbt clean" and it will clear the target folder
+
+## Here's the view of structure of this project:
+<img width="1861" height="975" alt="image" src="https://github.com/user-attachments/assets/a4e9a41e-054d-4127-89fc-a4aaacb3e0fa" />
+
+## Here's how the structure look in Snowflake
+<img width="1916" height="867" alt="image" src="https://github.com/user-attachments/assets/6c465001-e357-40c7-a221-976cbcef1cc4" />
+
